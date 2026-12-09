@@ -1,0 +1,4 @@
+# .github/CODEOWNERS
+* @bcgov/mapps_leads
+/site/ @mapps_leads
+/.github/ @mapps_leads
