@@ -1,0 +1,23 @@
+- adx_disablepagevalidation: false
+  adx_displayimageonly: false
+  adx_displayorder: 1
+  adx_displaypagechildlinks: false
+  adx_name: Home
+  adx_openinnewwindow: false
+  adx_pageid: daf9502b-1048-424b-ae2c-5f399387928f
+  adx_publishingstateid: 3fac9a97-e8bf-453f-9e40-7f6b2b8a8d55
+  adx_robotsfollowlink: true
+  adx_weblinkid: 025cddc4-131a-44d3-b3ee-c5868440cb86
+  adx_weblinksetid: 2b2aabac-f9f9-4440-845d-d847ce443041
+- adx_displayimageonly: false
+  adx_displayorder: 2
+  adx_displaypagechildlinks: false
+  adx_name: Test Page
+  adx_openinnewwindow: false
+  adx_pageid: 061de89d-3813-dca6-d641-31d9b4bbf02d
+  adx_publishingstateid: 3fac9a97-e8bf-453f-9e40-7f6b2b8a8d55
+  adx_robotsfollowlink: true
+  adx_weblinkid: 9200a7b0-c0c6-b01b-178e-054f10fbeabc
+  adx_weblinksetid: 2b2aabac-f9f9-4440-845d-d847ce443041
+  statecode: 1
+  statuscode: 2
