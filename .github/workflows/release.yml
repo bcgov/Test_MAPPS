@@ -1,0 +1,42 @@
+name: Release EAB site
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: windows-latest
+    environment: dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/powerplatform-actions/actions-install@v1
+      - name: Export managed solution from Dev
+        uses: microsoft/powerplatform-actions/export-solution@v1
+        with:
+          environment-url: ${{ vars.ENVIRONMENT_URL }}
+          app-id: ${{ vars.CLIENT_ID }}
+          client-secret: ${{ secrets.CLIENT_SECRET }}
+          tenant-id: ${{ vars.TENANT_ID }}
+          solution-name: EABFAC
+          solution-output-file: out/EABSite_managed.zip
+          managed: true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: solution
+          path: out/
+  deploy-test:
+    needs: build
+    runs-on: windows-latest
+    environment: test
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: solution
+          path: out/
+      - uses: microsoft/powerplatform-actions/actions-install@v1
+      - name: Import into Test
+        uses: microsoft/powerplatform-actions/import-solution@v1
+        with:
+          environment-url: ${{ vars.ENVIRONMENT_URL }}
+          app-id: ${{ vars.CLIENT_ID }}
+          client-secret: ${{ secrets.CLIENT_SECRET }}
+          tenant-id: ${{ vars.TENANT_ID }}
+          solution-file: out/EABSite_managed.zip
