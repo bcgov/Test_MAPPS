@@ -15,7 +15,7 @@ jobs:
           app-id: ${{ vars.CLIENT_ID }}
           client-secret: ${{ secrets.CLIENT_SECRET }}
           tenant-id: ${{ vars.TENANT_ID }}
-          solution-name: EABSite
+          solution-name: EABFAC
           solution-output-file: out/EABSite_managed.zip
           managed: true
       - uses: actions/upload-artifact@v4
