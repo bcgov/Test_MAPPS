@@ -1,1 +1,13 @@
-{}
+annotation:
+- RecordId: caaddab5-c4f4-f111-a5eb-7c1e52063912
+  DisplayName: theme.css
+  CheckSum: 
+  IsDeleted: true
+- RecordId: d4addab5-c4f4-f111-a5eb-7c1e52063912
+  DisplayName: bootstrap.min.css
+  CheckSum: 
+  IsDeleted: true
+- RecordId: e3addab5-c4f4-f111-a5eb-7c1e52063912
+  DisplayName: portalbasictheme.css
+  CheckSum: 
+  IsDeleted: true
